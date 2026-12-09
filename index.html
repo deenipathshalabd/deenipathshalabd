@@ -103,7 +103,7 @@ footer img{width:130px;border-radius:16px;border:2px solid var(--gold);margin-bo
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script>
 // ===== Supabase সেটিংস: supabase_setup.sql চালানোর পর আপনার Project URL ও anon public key এখানে বসান =====
-const CFG={url:"",key:"",wa:"8801988076357"};
+const CFG={url:"https://xsbgsdqmpxpoyhpirbzq.supabase.co",key:"sb_publishable_RFCMAOH6u3J29jIqpgY-tQ_2-w5Mhqj",wa:"8801988076357"};
 const sb=(CFG.url&&CFG.key&&window.supabase)?supabase.createClient(CFG.url,CFG.key):null;
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let L='bn';try{L=localStorage.getItem('l')||'bn'}catch(e){}
